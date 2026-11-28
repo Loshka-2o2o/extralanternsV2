@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "extralanterns:block/brass_lantern"
+    },
+    "hanging=true": {
+      "model": "extralanterns:block/brass_lantern_hanging"
+    }
+  }
+}

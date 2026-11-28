@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "extralanterns:block/diamond_lantern"
+    },
+    "hanging=true": {
+      "model": "extralanterns:block/diamond_lantern_hanging"
+    }
+  }
+}

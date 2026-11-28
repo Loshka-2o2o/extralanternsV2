@@ -1,0 +1,18 @@
+{
+  "block": {
+    "block.extralanterns.copper_lantern": "Медный фонарь",
+    "block.extralanterns.gold_lantern": "Золотой фонарь",
+    "block.extralanterns.diamond_lantern": "Алмазный фонарь",
+    "block.extralanterns.brass_lantern": "Латунный фонарь",
+    "block.extralanterns.zinc_lantern": "Цинковый фонарь",
+    "block.extralanterns.andesite_lantern": "Андезитовый фонарь",
+    "block.extralanterns.steel_lantern": "Стальной фонарь",
+    "block.extralanterns.lead_lantern": "Свинцовый фонарь",
+    "block.extralanterns.neptunium_lantern": "Нептуниевый фонарь",
+    "block.extralanterns.silver_lantern": "Серебряный фонарь",
+    "block.extralanterns.sapphire_lantern": "Сапфировый фонарь",
+    "block.extralanterns.dragonsteel_fire_lantern": "Огненный драконстальный фонарь",
+    "block.extralanterns.dragonsteel_ice_lantern": "Ледяной драконстальный фонарь",
+    "block.extralanterns.dragonsteel_lightning_lantern": "Молниевый драконстальный фонарь"
+  }
+}

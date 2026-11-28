@@ -1,0 +1,18 @@
+{
+  "block": {
+    "block.extralanterns.copper_lantern": "Copper Lantern",
+    "block.extralanterns.gold_lantern": "Gold Lantern",
+    "block.extralanterns.diamond_lantern": "Diamond Lantern",
+    "block.extralanterns.brass_lantern": "Brass Lantern",
+    "block.extralanterns.zinc_lantern": "Zinc Lantern",
+    "block.extralanterns.andesite_lantern": "Andesite Lantern",
+    "block.extralanterns.steel_lantern": "Steel Lantern",
+    "block.extralanterns.lead_lantern": "Lead Lantern",
+    "block.extralanterns.neptunium_lantern": "Neptunium Lantern",
+    "block.extralanterns.silver_lantern": "Silver Lantern",
+    "block.extralanterns.sapphire_lantern": "Sapphire Lantern",
+    "block.extralanterns.dragonsteel_fire_lantern": "Dragonsteel Fire Lantern",
+    "block.extralanterns.dragonsteel_ice_lantern": "Dragonsteel Ice Lantern",
+    "block.extralanterns.dragonsteel_lightning_lantern": "Dragonsteel Lightning Lantern"
+  }
+}

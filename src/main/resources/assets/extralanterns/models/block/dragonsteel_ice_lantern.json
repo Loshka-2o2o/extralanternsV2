@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_lantern",
+  "textures": {
+    "lantern": "extralanterns:block/dragonsteel_ice_lantern"
+  }
+}

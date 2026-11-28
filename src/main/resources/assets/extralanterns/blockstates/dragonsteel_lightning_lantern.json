@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "extralanterns:block/dragonsteel_lightning_lantern"
+    },
+    "hanging=true": {
+      "model": "extralanterns:block/dragonsteel_lightning_lantern_hanging"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "extralanterns:block/zinc_lantern"
+    },
+    "hanging=true": {
+      "model": "extralanterns:block/zinc_lantern_hanging"
+    }
+  }
+}

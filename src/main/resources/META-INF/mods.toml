@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="extralanterns"
+version="1.0.1"
+displayName="Extra Lanterns"
+description="Fourteen lanterns in different metals. Same look as the vanilla lantern, each with its own editable texture."
+
+[[dependencies.extralanterns]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.extralanterns]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
