@@ -62,7 +62,7 @@ public class ExtraLanterns {
     }
 
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
-        if (event.getTabKey() == CreativeModeTabs.DECORATIONS) {
+if (event.getTabKey() == CreativeModeTabs.FUNCTIONAL_BLOCKS) {
             ITEMS.getEntries().forEach(e -> event.accept(e.get()));
         }
     }
